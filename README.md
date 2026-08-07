@@ -1,0 +1,1 @@
+# esquenta-dev-referencias-dotnet-2026
