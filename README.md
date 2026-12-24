@@ -13,9 +13,6 @@ Número de participantes: **35 pessoas**
 
 ---
 
-
----
-
 Apresentações/talks que aconteceram durante o evento:
 
 _# ML.NET: usos e aplicabilidades para Machine Learning_
@@ -34,9 +31,9 @@ Tecnologias e tópicos abordados: **.NET, C#, ASP.NET Core, MCP, NuGet, Intelig�
 
 Acesse este [**link**](/img/) para visualizar todas as fotos das apresentações.
 
-Este evento foi uma parceria entre a comunidade [**.NET SP**](https://www.meetup.com/dotnet-Sao-Paulo/) e a [**XP Inc.**](https://www.linkedin.com/company/xpinc/).
+Este evento foi uma parceria entre as comunidades [**.NET SP**](https://www.meetup.com/dotnet-Sao-Paulo/) e [**Dev Referências**](https://www.devreferencias.com.br/) com a [**XP Inc.**](https://www.linkedin.com/company/xpinc/).
 
-Formulário utilizado para inscrições: [**Sympla**](https://www.sympla.com.br/evento/potencializando-aplicacoes-net-com-inteligencia-artificial-gratuito-e-presencial-sao-paulo-sp/3072488)
+Formulário utilizado para inscrições: [**Sympla**](https://www.sympla.com.br/evento/esquenta-dev-referencias-2026-com-xp-inc-e-net-sp-gratuito-e-presencial-sao-paulo-sp/3516285)
 
 Divulgação em redes sociais: [**LinkedIn**](https://www.linkedin.com/events/meetupxpinc-comunidade-netsp7361045010080751619/)
 
