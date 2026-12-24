@@ -1,4 +1,4 @@
-# esquenta-dev-referencias-dotnet-2026-08
+# Esquenta Dev Referências 2026 com XP Inc. e .NET SP
 
 
 Data: **06/08/2026 (quinta-feira)**
