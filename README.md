@@ -68,7 +68,4 @@ Deixamos aqui nossos agradecimentos à **Julia Martins Ferreira (XP Inc.)** pela
 
 ---
 
-https://www.sympla.com.br/evento/esquenta-dev-referencias-2026-com-xp-inc-e-net-sp-gratuito-e-presencial-sao-paulo-sp/3516285
-
-
 https://www.linkedin.com/posts/chrystianmote_devreferencias-xpinc-microsoft-ugcPost-7491341280812318720-FKyp/
