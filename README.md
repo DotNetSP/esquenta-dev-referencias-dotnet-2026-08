@@ -28,6 +28,9 @@ Palestrantes:
 - **Renato Groffe (Microsoft MVP, Docker Captain, Grafana Champion, APIsec U Ambassador, MTAC)**
 - **Milton Camara Gomes (Microsoft MVP)**
 
+
+IA, Agents, Containers, Visual Studio Code, Docker, Microsoft Azure, Microsoft Foundry, Azure Container Registry, Application Insights, Azure Monitor, OpenTelemetry, Grafana, .NET, C#...
+
 Tecnologias e tópicos abordados: **.NET, C#, ASP.NET Core, MCP, NuGet, Inteligência Artificial, LLMs, Visual Studio Code, GitHub Copilot, GitHub, SQL Server, Docker, Docker Compose, Docker Hub, Docker MCP Catalog, OpenTelemetry...**
 
 ---
