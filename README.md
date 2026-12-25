@@ -78,23 +78,10 @@ Deixamos aqui nossos agradecimentos à **Julia Martins Ferreira (XP Inc.)** pela
 
 ![Abertura 3](img/abertura-04.jpeg)
 
+![Dev Referências 1](img/dev-referencias-01.jpeg)
 
+![Dev Referências 2](img/dev-referencias-05.jpeg)
 
-1
-
-3
-
-4
-
-
-
-![Público](img/06.jpg)
-
-![Público 2](img/19.jpg)
-
-![Local do evento](img/16.jpg)
-
-![Coffee-break](img/61.jpg)
-
+![Dev Referências 3](img/dev-referencias-07.jpeg)
 
 ![Encerramento](img/encerramento-01.jpeg)
