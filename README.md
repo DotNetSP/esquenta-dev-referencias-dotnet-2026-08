@@ -29,7 +29,7 @@ Palestrantes:
 - **Milton Camara Gomes (Microsoft MVP)**
 
 
-Inteligência Artificial, Agents, Containers, Visual Studio Code, Docker, Containers, Microsoft Azure, Microsoft Foundry, LLMs, Azure Container Registry, Application Insights, Azure Monitor, OpenTelemetry, Grafana, .NET, C#, MCP, Azure Functions...
+Inteligência Artificial, Microsoft Foundry, Agents, Containers, Visual Studio Code, Docker, Containers, Microsoft Azure, LLMs, Azure Container Registry, Application Insights, Azure Monitor, OpenTelemetry, Grafana, .NET, C#, MCP, Azure Functions, Microsoft Learn MCP Server...
 
 Tecnologias e tópicos abordados: **.NET, C#, ASP.NET Core, MCP, NuGet, Inteligência Artificial, LLMs, Visual Studio Code, GitHub Copilot, GitHub, SQL Server, Docker, Docker Compose, Docker Hub, Docker MCP Catalog, OpenTelemetry...**
 
