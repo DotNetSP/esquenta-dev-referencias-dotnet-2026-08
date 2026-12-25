@@ -52,6 +52,16 @@ Deixamos aqui nossos agradecimentos à **Julia Martins Ferreira (XP Inc.)** pela
 
 ![Banner do evento](img/banner.jpg)
 
+![Diego e Rafael palestrando 1](img/diego-rafael-01.jpeg)
+
+![Diego e Rafael palestrando 2](img/diego-rafael-02.jpeg)
+
+![Diego e Rafael palestrando 3](img/diego-rafael-05.jpeg)
+
+![Diego e Rafael palestrando 4](img/diego-rafael-06.jpeg)
+
+![Diego e Rafael palestrando 5](img/diego-rafael-08.jpeg)
+
 ![Renato e Milton palestrando 1](img/renato-milton-03.jpeg)
 
 ![Renato e Milton palestrando 2](img/renato-milton-12.jpeg)
@@ -64,9 +74,8 @@ Deixamos aqui nossos agradecimentos à **Julia Martins Ferreira (XP Inc.)** pela
 
 
 
-![Gustavo palestrando](img/14.jpg)
 
-![Gustavo palestrando 2](img/09.jpg)
+
 
 ![Público](img/06.jpg)
 
