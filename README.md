@@ -22,7 +22,7 @@ Palestrantes:
 - **Diego Bertolli (Engineering Manager - XP Inc.)**
 - **Rafael Silva**
 
-Tecnologias e tópicos abordados: **Inteligência Artificial, Software Engineering, .NET, C#, Microsoft Foundry, Flutter, OpenTelemetry, Microsoft Azure...**
+Tecnologias e tópicos abordados: **Inteligência Artificial, Software Engineering, Produtividade, .NET, C#, Microsoft Foundry, Flutter, OpenTelemetry, Microsoft Azure...**
 
 _# Agents de Inteligência Artificial com .NET e Microsoft Foundry: da implementação à observabilidade!_
 
