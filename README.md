@@ -15,9 +15,10 @@ Número de participantes: **35 pessoas**
 
 Apresentações/talks que aconteceram durante o evento:
 
-_# ML.NET: usos e aplicabilidades para Machine Learning_
+_# IA como Vantagem Competitiva: Da Eficiência Operacional à Excelência na Experiência do Cliente_
 
-Palestrante: **Gustavo Romano (Sócio e Staff Software Engineer da XP Inc.)**
+Palestrantes:
+- **Diego Bertolli (Engineering Manager - XP Inc.)**
 
 Tecnologias e tópicos abordados: **.NET, ML.NET, TensorFlow, Machine Learning, Inteligência Artificial, Microsoft Azure...**
 
