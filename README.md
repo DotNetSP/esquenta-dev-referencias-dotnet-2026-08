@@ -6,7 +6,7 @@ Data: **06/08/2026 (quinta-feira)**
 Organizadores:
 - **Julia Martins Ferreira (XP Inc.)**
 - **Renato Groffe (Microsoft MVP, Docker Captain, Grafana Champion, APIsec U Ambassador, MTAC)**
-- **Milton Camara Gomes (Microsoft MVP, MTAC)**
+- **Milton Camara Gomes (Microsoft MVP)**
 - **Karina Armando (Dev Referências)**
 - **Bruno Lins (Dev Referências)**
 
