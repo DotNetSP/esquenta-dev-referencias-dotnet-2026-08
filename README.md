@@ -1,5 +1,5 @@
 # Esquenta Dev Referências 2026 com XP Inc. e .NET SP
-
+Fotos e informações gerais sobre o evento "Esquenta Dev Referências 2026 com XP Inc. e .NET SP", realizado na cidade de São Paulo-SP em 06/08/2026.
 
 Data: **06/08/2026 (quinta-feira)**
 
@@ -35,7 +35,7 @@ Este evento foi uma parceria entre as comunidades [**.NET SP**](https://www.meet
 
 Formulário utilizado para inscrições: [**Sympla**](https://www.sympla.com.br/evento/esquenta-dev-referencias-2026-com-xp-inc-e-net-sp-gratuito-e-presencial-sao-paulo-sp/3516285)
 
-Divulgação em redes sociais: [**LinkedIn**](https://www.linkedin.com/events/meetupxpinc-comunidade-netsp7361045010080751619/)
+Divulgação em redes sociais: [**LinkedIn ??????????????????????????**](https://www.linkedin.com/events/meetupxpinc-comunidade-netsp7361045010080751619/)
 
 Local: **XP Espaço Faria Lima - Rua Avenida Brigadeiro Faria Lima, 3320 - Itaim Bibi - São Paulo-SP - CEP 04538-132**
 
