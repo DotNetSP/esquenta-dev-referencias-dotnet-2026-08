@@ -22,9 +22,11 @@ Palestrantes:
 
 Tecnologias e tópicos abordados: **.NET, ML.NET, TensorFlow, Machine Learning, Inteligência Artificial, Microsoft Azure...**
 
-_# .NET + MCP: integrando com facilidade soluções de Inteligência Artificial a suas aplicações!_
+_# Agents de Inteligência Artificial com .NET e Microsoft Foundry: da implementação à observabilidade!_
 
-Palestrantes: **Renato Groffe (Microsoft MVP, Docker Captain, APIsec U Ambassador, MTAC)** e **Milton Camara Gomes (Microsoft MVP, MTAC)**
+Palestrantes:
+- **Renato Groffe (Microsoft MVP, Docker Captain, Grafana Champion, APIsec U Ambassador, MTAC)**
+- **Milton Camara Gomes (Microsoft MVP)**
 
 Tecnologias e tópicos abordados: **.NET, C#, ASP.NET Core, MCP, NuGet, Inteligência Artificial, LLMs, Visual Studio Code, GitHub Copilot, GitHub, SQL Server, Docker, Docker Compose, Docker Hub, Docker MCP Catalog, OpenTelemetry...**
 
