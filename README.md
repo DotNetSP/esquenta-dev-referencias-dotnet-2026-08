@@ -1,10 +1,6 @@
 # Esquenta Dev Referências 2026 com XP Inc. e .NET SP
 Fotos e informações gerais sobre o evento "Esquenta Dev Referências 2026 com XP Inc. e .NET SP", realizado na cidade de São Paulo-SP.
 
-## Informações sobre o Evento
-
-
-
 Data: **06/08/2026 (quinta-feira)**
 
 Organizadores:
@@ -44,10 +40,9 @@ Este evento foi uma parceria entre as comunidades [**.NET SP**](https://www.meet
 
 Formulário utilizado para inscrições: [**Sympla**](https://www.sympla.com.br/evento/esquenta-dev-referencias-2026-com-xp-inc-e-net-sp-gratuito-e-presencial-sao-paulo-sp/3516285)
 
-Divulgação em redes sociais: [**LinkedIn ??????????????????????????**](https://www.linkedin.com/events/meetupxpinc-comunidade-netsp7361045010080751619/)
+Divulgação em redes sociais: [**LinkedIn**](https://www.linkedin.com/posts/devreferencias-dotnet-azure-share-7488330692993507328-xtcT/)
 
-
-Feedbacks sobre o evento no LinkedIn: [**Feedback 1**](https://www.linkedin.com/posts/chrystianmote_devreferencias-xpinc-microsoft-ugcPost-7491341280812318720-FKyp/) | [**Feedback 2**](https://www.linkedin.com/posts/arielnatan-rocha_engenhariadedados-inteligaeanciaartificial-ugcPost-7491515213171818496-ntHV/)
+Feedbacks sobre o evento no LinkedIn: [**Feedback 1**](https://www.linkedin.com/posts/chrystianmote_devreferencias-xpinc-microsoft-ugcPost-7491341280812318720-FKyp/) | [**Feedback 2**](https://www.linkedin.com/posts/arielnatan-rocha_engenhariadedados-inteligaeanciaartificial-ugcPost-7491515213171818496-ntHV/) | [**Feedback 3**] (https://www.linkedin.com/posts/caio-matheus-b68977236_dotnet-microsoftfoundry-ia-ugcPost-7491473039516422145-iejC/)
 
 Local: **XP Inc. - Rua Alexandre Dumas, 2202 - Chácara Santo Antônio - São Paulo-SP - CEP 04717-004**
 
