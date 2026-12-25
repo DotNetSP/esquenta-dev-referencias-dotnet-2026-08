@@ -1,5 +1,5 @@
 # Esquenta Dev Referências 2026 com XP Inc. e .NET SP
-Fotos e informações gerais sobre o evento "Esquenta Dev Referências 2026 com XP Inc. e .NET SP", realizado na cidade de São Paulo-SP em 06/08/2026.
+Fotos e informações gerais sobre o evento "Esquenta Dev Referências 2026 com XP Inc. e .NET SP", realizado na cidade de São Paulo-SP.
 
 Data: **06/08/2026 (quinta-feira)**
 
