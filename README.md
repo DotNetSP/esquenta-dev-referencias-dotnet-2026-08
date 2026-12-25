@@ -20,7 +20,7 @@ _# IA como Vantagem Competitiva: Da Eficiência Operacional à Excelência na Ex
 
 Palestrantes:
 - **Diego Bertolli (Engineering Manager - XP Inc.)**
-- **Rafael Silva**
+- **Rafael Silva (Senior Software Engineer - XP Inc.)**
 
 Tecnologias e tópicos abordados: **Inteligência Artificial, Software Engineering, Produtividade, .NET, C#, Microsoft Foundry, Flutter, OpenTelemetry, Microsoft Azure...**
 
