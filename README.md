@@ -72,8 +72,19 @@ Deixamos aqui nossos agradecimentos à **Julia Martins Ferreira (XP Inc.)** pela
 
 ![Renato e Milton palestrando 5](img/renato-milton-16.jpeg)
 
+![Abertura 1](img/abertura-01.jpeg)
+
+![Abertura 2](img/abertura-03.jpeg)
+
+![Abertura 3](img/abertura-04.jpeg)
 
 
+
+1
+
+3
+
+4
 
 
 
