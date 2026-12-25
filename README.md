@@ -67,7 +67,3 @@ Deixamos aqui nossos agradecimentos à **Julia Martins Ferreira (XP Inc.)** pela
 ![Local do evento](img/16.jpg)
 
 ![Coffee-break](img/61.jpg)
-
----
-
-
